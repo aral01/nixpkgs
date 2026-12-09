@@ -2388,6 +2388,11 @@
     githubId = 59250656;
     matrix = "@vegardbm:matrix.org";
   };
+  aral01 = {
+    name = "aral01";
+    github = "aral01";
+    githubId = 54751478;
+  };
   aras14hd = {
     email = "aras@aras14.dev";
     name = "Aras";
